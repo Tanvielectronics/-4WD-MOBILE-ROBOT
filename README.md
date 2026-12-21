@@ -1,5 +1,4 @@
-# -4WD-MOBILE-ROBOT
-MY FIRST REPOSITORY
+
 # 4WD Mobile Robot Hardware Research
 
 ## Introduction
