@@ -10,3 +10,9 @@ This research focuses on selecting suitable hardware components for a 4-Wheel Dr
 - Analyze battery and power requirements.
 - Identify hardware suitable for a payload above 20 kg.
 - Select reliable and efficient components for robot development.
+| Sr. No. | Driving Mechanism  | Motor Selection Relation                |
+| ------- | ------------------ | --------------------------------------- |
+| 1       | Differential Drive | Speed and torque matching               |
+| 2       | Skid Steering      | High torque required for turning        |
+| 3       | Mecanum Drive      | Individual motor control for each wheel |
+| 4       | Omni Wheel Drive   | Motor speed coordination for movement   |
