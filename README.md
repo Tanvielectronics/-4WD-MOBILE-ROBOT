@@ -11,9 +11,11 @@ This research focuses on selecting suitable hardware components for a 4-Wheel Dr
 - Identify hardware suitable for a payload above 20 kg.
 - Select reliable and efficient components for robot development.
 
-## Driving Mechanism and Motor Selection Relation
+  
+Motor selection depends on the type of driving mechanism used in the robots.
+## Relation between Driving Mechanism and Motor Selection 
 
-| Sr. No. | Driving Mechanism | Motor Selection Relation |
+| Sr. No. | Driving Mechanism | Motor Selection          |
 |---------|-------------------|--------------------------|
 | 1 | Differential Drive | Speed and torque matching |
 | 2 | Skid Steering | High torque required for turning |
