@@ -52,7 +52,6 @@ Therefore, DC geared motors are a suitable choice for 4WD mobile robots based on
 
 
 
-
 ## Motor Specifications (Basic)
 
 The following table shows the basic specifications of the Johnson DC Geared Motors used for 4WD mobile robot research.
@@ -114,6 +113,10 @@ The following table compares 60 RPM and 100 RPM Johnson DC Geared Motors with an
 | Non-Encoder DC Geared Motor | 100 RPM | 10 kg-cm | 27.18 kg-cm | No |
 | Encoder DC Geared Motor | 60 RPM | 19 kg-cm | 38 kg-cm | Yes |
 | Encoder DC Geared Motor | 100 RPM | 12.5 kg-cm | 27.18 kg-cm | Yes |
+
+ For exact datasheets and component links, use hardware component references
+https://download.robokits.co.in/downloads/RMCS-3070.pdf
+
 
 ### Best Motor Selection
 
