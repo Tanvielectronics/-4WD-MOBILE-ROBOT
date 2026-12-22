@@ -2,7 +2,7 @@
 
 ## 4WD Mobile Robot – Hardware Research
 
-## 1. Robot Overview
+# 1. Robot Overview
 A 4WD (Four-Wheel Drive) Mobile Robot is a robotic system that uses four wheels to move. Each wheel is driven by a motor or by a shared motor mechanism. It can move forward, backward, turn left, and turn right.
 
 4WD mobile robots are used for different purposes:
@@ -18,7 +18,7 @@ This research focuses on selecting suitable hardware components for a 4-Wheel Dr
 - Identify hardware suitable for a payload above 20 kg.
 - Select reliable and efficient components for robot development.
 
-## 2. Driving Mechanism
+# 2. Driving Mechanism
 
 ## Driving Mechanisms of 4WD Mobile Robots
 
@@ -32,7 +32,7 @@ A 4WD mobile robot can use different driving mechanisms depending on its movemen
 | Omni Wheel Drive | Omni wheels allow movement in multiple directions with coordinated motor control. | Mobile robotic platforms |
 
 
-## 3. Hardware Components
+# 3. Hardware Components
 
 ## Hardware Components of a 4WD Mobile Robot
 
@@ -51,24 +51,24 @@ The following table describes the major hardware components used in a 4WD mobile
 | Communication Module | Enables communication between the robot and a control device. | Wi-Fi, Bluetooth, UART |
 
 
-## 4. Motor Selection and Specifications
+# 4. Motor Selection and Specifications
 https://github.com/Tanvielectronics/-4WD-MOBILE-ROBOT/blob/main/documents.md
 
-## 5. Motor Driver Selection
+# 5. Motor Driver Selection
 
-## 6. Encoder and Feedback System
+# 6. Encoder and Feedback System
 
-## 7. Microcontroller Selection
+# 7. Microcontroller Selection
 
-## 8. Battery and Power Supply
+# 8. Battery and Power Supply
 
-## 9. Wheel and Chassis Selection
+# 9. Wheel and Chassis Selection
 
-## 10. Communication System
+# 10. Communication System
 
-## 11. Motor Control Method
+# 11. Motor Control Method
 
-## 12. Payload and Speed Requirements
+# 12. Payload and Speed Requirements
 
 ## 13. Hardware Connections
 
