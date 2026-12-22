@@ -70,8 +70,8 @@ https://github.com/Tanvielectronics/-4WD-MOBILE-ROBOT/blob/main/documents.md
 
 # 12. Payload and Speed Requirements
 
-## 13. Hardware Connections
+# 13. Hardware Connections
 
-## 14. Advantages and Limitations
+# 14. Advantages and Limitations
 
-## 15. Conclusion
+# 15. Conclusion
