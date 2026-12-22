@@ -54,24 +54,4 @@ The following table describes the major hardware components used in a 4WD mobile
 ## 4. Motor Selection and Specifications
 https://github.com/Tanvielectronics/-4WD-MOBILE-ROBOT/blob/main/documents.md
 
-## 5. Motor Driver Selection
 
-## 6. Encoder and Feedback System
-
-## 7. Microcontroller Selection
-
-## 8. Battery and Power Supply
-
-## 9. Wheel and Chassis Selection
-
-## 10. Communication System
-
-## 11. Motor Control Method
-
-## 12. Payload and Speed Requirements
-
-## 13. Hardware Connections
-
-## 14. Advantages and Limitations
-
-## 15. Conclusion
