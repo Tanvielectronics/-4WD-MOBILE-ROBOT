@@ -1,12 +1,4 @@
 
-## Relation between Driving Mechanism and Motor Selection 
-
-| Sr. No. | Driving Mechanism | Motor Selection          |
-|---------|-------------------|--------------------------|
-| 1 | Differential Drive | Speed and torque matching |
-| 2 | Skid Steering | High torque required for turning |
-| 3 | Mecanum Drive | Individual motor control for each wheel |
-| 4 | Omni Wheel Drive | Motor speed coordination for movement |
 
 ## 4WD Mobile Robot – Hardware Research
 
