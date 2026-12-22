@@ -114,8 +114,19 @@ The following table compares 60 RPM and 100 RPM Johnson DC Geared Motors with an
 | Encoder DC Geared Motor | 60 RPM | 19 kg-cm | 38 kg-cm | Yes |
 | Encoder DC Geared Motor | 100 RPM | 12.5 kg-cm | 27.18 kg-cm | Yes |
 
- For exact datasheets and component links, use hardware component references
-https://download.robokits.co.in/downloads/RMCS-3070.pdf
+
+## Motor Components – Official Datasheets
+
+The following table provides the official datasheet links for the DC geared motors selected for hardware research.
+
+| Sr. No. | Component Name | Model Number | RPM | Official Datasheet |
+|:---:|---|---|:---:|---|
+| 1 | Johnson Quad Encoder Geared DC Motor | RMCS-3070 | 100 RPM | [Open PDF](https://download.robokits.co.in/downloads/RMCS-3070.pdf) |
+| 2 | Johnson Quad Encoder Geared DC Motor | RMCS-3064 | 60 RPM | [Open PDF](https://download.robokits.co.in/downloads/RMCS-3064.pdf) |
+| 3 | Johnson Geared DC Motor | RKI-1147 | 60 RPM | [Open PDF](https://download.robokits.co.in/downloads/RKI-1147.pdf) |
+| 4 | Johnson Geared DC Motor | RKI-1146 | 100 RPM | [Open PDF](https://download.robokits.co.in/downloads/RKI-1146.pdf) |
+
+**Source:** [Robokits India](https://robokits.co.in/)
 
 
 ### Best Motor Selection
