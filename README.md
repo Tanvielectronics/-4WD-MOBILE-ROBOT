@@ -51,9 +51,9 @@ The following table describes the major hardware components used in a 4WD mobile
 | Communication Module | Enables communication between the robot and a control device. | Wi-Fi, Bluetooth, UART |
 
 ## Documentation
-[Motor Selection and Specifications](./Motor%20Selection%20and%20Specifications.md)
+1. [Motor Selection and Specifications](./Motor%20Selection%20and%20Specifications.md)
+2. 
 
 
-## 5. Motor Driver Selection
 
 
