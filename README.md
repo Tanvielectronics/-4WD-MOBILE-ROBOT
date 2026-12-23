@@ -52,8 +52,7 @@ The following table describes the major hardware components used in a 4WD mobile
 
 
 ## 4. Motor Selection and Specifications
-documents.md
-documents.md
 
+documents.md
 
 
