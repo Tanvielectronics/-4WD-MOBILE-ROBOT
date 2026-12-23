@@ -50,8 +50,8 @@ The following table describes the major hardware components used in a 4WD mobile
 | Sensors | Detect obstacles and environmental conditions. | Range, Accuracy, Interface |
 | Communication Module | Enables communication between the robot and a control device. | Wi-Fi, Bluetooth, UART |
 
+## Documentation
 
-## 4. Motor Selection and Specifications
 
 [Documents](documents.md)
 
