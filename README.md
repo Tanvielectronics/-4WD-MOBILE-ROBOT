@@ -15,7 +15,7 @@ This research focuses on selecting suitable hardware components for a 4-Wheel Dr
 - Study and compare DC geared motors based on RPM and torque.
 - Research motor drivers and encoder feedback.
 - Analyze battery and power requirements.
-- Identify hardware suitable for a payload above 20 kg.
+- Identify hardware suitable for a payload above 25 kg.
 - Select reliable and efficient components for robot development.
 
 ## 2. Driving Mechanism
